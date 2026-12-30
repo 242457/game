@@ -1,11 +1,7 @@
-#include <iostream>
-#include <string>
-int user_output(int token);
-int error(int token);
-int ground(int* score);
+#include"include.hpp"
 int gamestart(int* score)
 {
-	std::cout<<"\n\033[2J\033[Hhello\n";
+	std::cout<<"\nhello\n";
 	while (true)
 	{
 		std::cin.clear();
@@ -25,6 +21,10 @@ int gamestart(int* score)
 			if(exittype=="exit")
 			{
 				return 0;
+			}
+			else
+			{
+				user_output(3);
 			}
 		}
 		else if(type=="1")

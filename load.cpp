@@ -1,5 +1,4 @@
-#include <fstream>
-#include <string>
+#include"include.hpp"
 std::string load()
 {
     std::ifstream file_in("log.txt");
